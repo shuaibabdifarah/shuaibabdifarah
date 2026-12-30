@@ -16,6 +16,6 @@ Data Scientist skilled in Machine Learning, Exploratory Data Analysis (EDA), and
 ---
 
 ### Let's Connect.    
-**.Linkedin**  [Shuaib ABDI](in/shuaib-abdi-ba3879459)   
+**.Linkedin**  [Shuaib ABDI](https://linkedin.com/shuaib-abdi-ba3879459)   
 **.Email**     [shuaibabdi876@gmail.com](mailto:shuaibabdi876@gmail.com)    
 **.Tell**      [+254704342511](tell:+254704342511)
