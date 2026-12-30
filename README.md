@@ -1,4 +1,4 @@
-## Hi there 👋  
+## Hi there I'm Shuaib👋  
 ### Final-year Data Science student   
 Data Scientist skilled in Machine Learning, Exploratory Data Analysis (EDA), and Data Visualization, turning complex, raw datasets into clear strategic decisions that drive revenue growth and operational efficiency.  
 
@@ -16,6 +16,6 @@ Data Scientist skilled in Machine Learning, Exploratory Data Analysis (EDA), and
 ---
 
 ###Let's Connect.  
-**.Linkedin** [Shuaib ABDI](https://  
-**.Email** [shuaibabdi876@gmail.com](mailto:shuaibabdi876@gmail.com)  
-**.Tell** [+254704342511](tell:+254704342511)
+**.Linkedin**  [Shuaib ABDI](in/shuaib-abdi-ba3879459) 
+**.Email**     [shuaibabdi876@gmail.com](mailto:shuaibabdi876@gmail.com)  
+**.Tell**      [+254704342511](tell:+254704342511)
